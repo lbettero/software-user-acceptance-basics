@@ -1,16 +1,23 @@
 ---
 name: software-user-acceptance-basics
-description: Evaluate observable software behavior and usability against documented requirements using the interface available to the intended user.
+description: Avalia o comportamento observável e a usabilidade de um software diante dos requisitos documentados, pela interface disponível ao público pretendido.
+metadata:
+  version: "1.0.0"
 ---
 
-# Software User Acceptance Basics
+# Fundamentos de aceitação de software pelo usuário
 
-1. Record the version, environment, user role and requirement source. Mark proposed usability expectations separately from approved acceptance criteria.
-2. Pick representative user tasks. During each task, use the product interface and help available to that user. Record confusion and assistance before proceeding.
-3. Compare the observed outcome with the criterion. Record the steps, expected result, observed result, status and evidence. Mark cases blocked when prerequisites are missing.
-4. Use code and logs after the task to investigate causes. Preserve the observed outcome even when technical investigation explains a workaround.
-5. Report acceptance and usability separately. A task may pass its criterion while remaining difficult to discover.
+1. Registre a versão, o ambiente, o papel do usuário e a fonte do requisito. Separe expectativas de usabilidade propostas dos critérios de aceitação aprovados.
+2. Selecione tarefas representativas. Durante cada uma, use a interface do produto e a ajuda disponível para aquele perfil. Registre dificuldades e ajuda recebida antes de prosseguir.
+3. Compare o resultado observado com o critério. Registre os passos, o resultado esperado, o observado, o estado e a evidência. Marque como bloqueados os casos sem pré-requisitos.
+4. Consulte código e logs após a tarefa para investigar causas. Preserve o resultado observado mesmo quando a investigação técnica explicar como contornar a dificuldade.
+5. Registre aceitação e usabilidade separadamente. Uma tarefa pode atender ao critério e ainda ser difícil de encontrar.
 
-## Example
+## Exemplo
 
-For a documented requirement that a visitor can copy their transcript, open a page as a visitor, enter two lines, click Copy and paste into a plain-text field. Verify the line break. Record any assistance separately.
+Se o requisito disser que visitantes podem copiar a transcrição, abra a página como visitante, insira duas linhas, clique em Copiar e cole em um campo de texto simples. Verifique a quebra de linha e registre separadamente a ajuda recebida.
+
+## Autoria e fontes
+
+- Autoria e adaptação: Lívia Bettero (Voxiferum), conforme o [README](README.md). A edição básica deriva da skill Software User Acceptance, da HumanitasTech, identificada no mesmo arquivo.
+- O [padrão editorial](https://github.com/lbettero/padronizar-skills/tree/v1.0.1) orientou esta revisão, preparada com o Codex.
